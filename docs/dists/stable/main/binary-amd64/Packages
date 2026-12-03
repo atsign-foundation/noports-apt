@@ -1,24 +1,5 @@
 Package: noports
 Architecture: amd64
-Version: 5.15.1
-Priority: optional
-Section: net
-Maintainer: Chris Swan <chris@atsign.com>
-Installed-Size: 115387
-Provides: noports
-Depends: libc6
-Filename: pool/main/noports_5.15.1_amd64.deb
-Size: 47716050
-MD5sum: 9901cc8f1d2261acb8ce9b389007d1a5
-SHA1: eb72ed7325ecd9fe5543fe7bccb082fcd3426e04
-SHA256: 1daf6ed30cd977a8963bcbcebbdf4ace8a458526d5e65a5799886cfccc470945
-SHA512: cde9efdf7ab4babde60813ca2ceb7792dfed0995b012ec29f1d429f1738bdc66e84670006d4235477ffc4ecd1d3abe2fe2238c2300ba3e6c0384ea4c2f9bd141
-Homepage: http://noports.com
-Description: Connect to any device with no external
- listening ports open
-
-Package: noports
-Architecture: amd64
 Version: 5.15.2
 Priority: optional
 Section: net
@@ -70,6 +51,25 @@ MD5sum: ada9d0d7ffbe96aca61139c2646fe36f
 SHA1: ff89eb46240c14ca8079b914879d94320cc6fc42
 SHA256: 2412514f6f7532ddd43ba6370b49be84b8256393b7472c1f50da962b1985f18a
 SHA512: d0498aaacc6a054a70c69581964338dd2454e694084912a6390d68f953089836447d4807b463a7fb6ad55357d987a3cd1c61918f5ba2b98312a06136ed54c2e5
+Homepage: http://noports.com
+Description: Connect to any device with no external
+ listening ports open
+
+Package: noports
+Architecture: amd64
+Version: 5.20.0
+Priority: optional
+Section: net
+Maintainer: Chris Swan <chris@atsign.com>
+Installed-Size: 24485
+Provides: noports
+Depends: libc6
+Filename: pool/main/noports_5.20.0_amd64.deb
+Size: 10108802
+MD5sum: e6282dd578bfc134e881e51218e32821
+SHA1: dd15b608dd82f469d5a3de8d04900dad56183226
+SHA256: 372a9e78d4ad5652bf9f0f60e3d83d9c1ff006993a1f2983ae7721417d96ea85
+SHA512: 0ea6a62bb6f6f4529eaa44ee709979b215b9c0aa074b2b241f644c9379112823887c74850f9cbf95471d69284594a4792161eff3801e011e74b516cbd09a8bb3
 Homepage: http://noports.com
 Description: Connect to any device with no external
  listening ports open

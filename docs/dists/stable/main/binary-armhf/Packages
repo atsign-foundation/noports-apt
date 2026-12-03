@@ -1,24 +1,5 @@
 Package: noports
 Architecture: armhf
-Version: 5.15.1
-Priority: optional
-Section: net
-Maintainer: Chris Swan <chris@atsign.com>
-Installed-Size: 97026
-Provides: noports
-Depends: libc6
-Filename: pool/main/noports_5.15.1_armhf.deb
-Size: 45111224
-MD5sum: 65bad615f56cc9604fe4210e788e1ff2
-SHA1: bf60dbf3132c6ebef3ba5cb97166cebc500096a3
-SHA256: 3c21a2d00a5e8e5130c208c2a4a878ce6f8d1e4613c954c3edef2dbf10d7a986
-SHA512: 0841f10532a10a52ac619c57fdabae2ca4d711bb5824f1ff76dcecbf4e58e0001a52a5f1c481f761ca306ea72308d4bb2cea21129d17492104ed6a1ca52f10cf
-Homepage: http://noports.com
-Description: Connect to any device with no external
- listening ports open
-
-Package: noports
-Architecture: armhf
 Version: 5.15.2
 Priority: optional
 Section: net
@@ -70,6 +51,25 @@ MD5sum: 2a0fa35fb452e5a8dc8efeb23d390c01
 SHA1: 554441cb6a252510ef509dee41efe46bb6874dea
 SHA256: 6762632819af3af4802a3b95f53cf74b611839e8dbe9a406bd798be9fc1e41f0
 SHA512: 7a21cd32796033f66b1bb846f5593720bf80f149c6e4778634ff7ff6d78464a614332a6648181980d5c2f75efbd526b0855cd7e64033dcd830b13a347251a720
+Homepage: http://noports.com
+Description: Connect to any device with no external
+ listening ports open
+
+Package: noports
+Architecture: armhf
+Version: 5.20.0
+Priority: optional
+Section: net
+Maintainer: Chris Swan <chris@atsign.com>
+Installed-Size: 20806
+Provides: noports
+Depends: libc6
+Filename: pool/main/noports_5.20.0_armhf.deb
+Size: 9662772
+MD5sum: d96a153f2983adb64dc04b757e064827
+SHA1: 07a70d7597b57b1b8f16ce0be49b68a2c76f03b7
+SHA256: ca90bf01034ea155fda4b7705425d395b9c3a09302a6bc192a867522d5b803c6
+SHA512: e8ba37952b946b65ec36ec5d1827060a444b57648347c52f6aa3e53ae222e20cd8b89c35333a41417916cc2ee288afc68ecc470b4dbdf77a64c32a70bee33d92
 Homepage: http://noports.com
 Description: Connect to any device with no external
  listening ports open
